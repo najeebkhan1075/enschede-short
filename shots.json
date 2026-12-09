@@ -1,0 +1,91 @@
+{
+ "duration_s": 69.646,
+ "flash": [
+  116,
+  120
+ ],
+ "fps": 30,
+ "note": "1 hook depot among homes golden, 2 quiet Saturday street, 3 homes surround depot, 4 only depot residential Dutch flag, 5 inside 177t crates, 6 fire begins cause unsettled, 7 flames containers, 8 firefighters truck hose, 9 explosions distant, 10 destroyed homes empty street, 11 memorial candles golden, 12 sky burst vs packed matchbox, 13 chain reaction separated matches, 14 investigators containers labels clipboard, 15 separated bunkers rebuilt Roombeek, 16 annual remembrance golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 116
+  },
+  {
+   "id": 2,
+   "a": 116,
+   "b": 250
+  },
+  {
+   "id": 3,
+   "a": 250,
+   "b": 375
+  },
+  {
+   "id": 4,
+   "a": 375,
+   "b": 459
+  },
+  {
+   "id": 5,
+   "a": 459,
+   "b": 583
+  },
+  {
+   "id": 6,
+   "a": 583,
+   "b": 726
+  },
+  {
+   "id": 7,
+   "a": 726,
+   "b": 847
+  },
+  {
+   "id": 8,
+   "a": 847,
+   "b": 934
+  },
+  {
+   "id": 9,
+   "a": 934,
+   "b": 1051
+  },
+  {
+   "id": 10,
+   "a": 1051,
+   "b": 1205
+  },
+  {
+   "id": 11,
+   "a": 1205,
+   "b": 1337
+  },
+  {
+   "id": 12,
+   "a": 1337,
+   "b": 1496
+  },
+  {
+   "id": 13,
+   "a": 1496,
+   "b": 1604
+  },
+  {
+   "id": 14,
+   "a": 1604,
+   "b": 1748
+  },
+  {
+   "id": 15,
+   "a": 1748,
+   "b": 1886
+  },
+  {
+   "id": 16,
+   "a": 1886,
+   "b": 2089
+  }
+ ]
+}

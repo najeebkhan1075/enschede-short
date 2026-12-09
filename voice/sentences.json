@@ -1,0 +1,168 @@
+{
+ "full_duration": 69.646417,
+ "sentence_sum_raw": 79.88229199999999,
+ "scale": 0.8718630281664929,
+ "sentences": [
+  {
+   "sentence": "A fireworks warehouse among people's homes turned celebration into catastrophe.",
+   "start": 0.0,
+   "end": 3.864,
+   "duration": 3.864,
+   "words": 10
+  },
+  {
+   "sentence": "On the thirteenth of May, two thousand, Enschede, in the Netherlands, was enjoying a quiet Saturday.",
+   "start": 3.864,
+   "end": 8.322,
+   "duration": 4.458,
+   "words": 16
+  },
+  {
+   "sentence": "In Roombeek, homes, gardens and bicycles surrounded the S.E.",
+   "start": 8.322,
+   "end": 11.488,
+   "duration": 3.166,
+   "words": 9
+  },
+  {
+   "sentence": "Fireworks depot.",
+   "start": 11.488,
+   "end": 12.484,
+   "duration": 0.996,
+   "words": 2
+  },
+  {
+   "sentence": "It was the country's only such depot inside a residential area.",
+   "start": 12.484,
+   "end": 15.289,
+   "duration": 2.805,
+   "words": 11
+  },
+  {
+   "sentence": "Inside were about one hundred and seventy-seven tonnes of fireworks for concerts and festivals.",
+   "start": 15.289,
+   "end": 19.437,
+   "duration": 4.148,
+   "words": 14
+  },
+  {
+   "sentence": "That afternoon, fire began in the central building.",
+   "start": 19.437,
+   "end": 22.06,
+   "duration": 2.624,
+   "words": 8
+  },
+  {
+   "sentence": "Its exact cause was never settled.",
+   "start": 22.06,
+   "end": 24.193,
+   "duration": 2.133,
+   "words": 6
+  },
+  {
+   "sentence": "Flames reached stored fireworks and shipping containers outside, and small explosions began.",
+   "start": 24.193,
+   "end": 28.238,
+   "duration": 4.045,
+   "words": 12
+  },
+  {
+   "sentence": "Firefighters rushed in, not knowing how much danger surrounded them.",
+   "start": 28.238,
+   "end": 31.12,
+   "duration": 2.882,
+   "words": 10
+  },
+  {
+   "sentence": "Within about an hour, the depot exploded again and again, each blast larger.",
+   "start": 31.12,
+   "end": 35.035,
+   "duration": 3.915,
+   "words": 13
+  },
+  {
+   "sentence": "The final explosion tore through Roombeek.",
+   "start": 35.035,
+   "end": 37.168,
+   "duration": 2.133,
+   "words": 6
+  },
+  {
+   "sentence": "Four hundred homes were destroyed, fifteen hundred buildings damaged.",
+   "start": 37.168,
+   "end": 40.154,
+   "duration": 2.985,
+   "words": 9
+  },
+  {
+   "sentence": "Twenty-three people died, including four firefighters.",
+   "start": 40.154,
+   "end": 42.597,
+   "duration": 2.443,
+   "words": 6
+  },
+  {
+   "sentence": "About nine hundred and fifty were injured.",
+   "start": 42.597,
+   "end": 44.575,
+   "duration": 1.978,
+   "words": 7
+  },
+  {
+   "sentence": "Fireworks should burn one by one in the sky.",
+   "start": 44.575,
+   "end": 47.224,
+   "duration": 2.65,
+   "words": 9
+  },
+  {
+   "sentence": "Packed together on the ground, each can light its neighbours.",
+   "start": 47.224,
+   "end": 49.874,
+   "duration": 2.65,
+   "words": 10
+  },
+  {
+   "sentence": "That chain reaction is why distance, separation and honest labels matter.",
+   "start": 49.874,
+   "end": 53.479,
+   "duration": 3.605,
+   "words": 11
+  },
+  {
+   "sentence": "Investigators found fireworks beyond permits, in containers, and more dangerous than their labels suggested.",
+   "start": 53.479,
+   "end": 58.273,
+   "duration": 4.794,
+   "words": 14
+  },
+  {
+   "sentence": "Afterwards, the Netherlands tightened storage and sale, closed illegal depots, and rebuilt Roombeek.",
+   "start": 58.273,
+   "end": 62.86,
+   "duration": 4.587,
+   "words": 13
+  },
+  {
+   "sentence": "Every year, Enschede remembers the twenty-three, and the neighbourhood changed forever.",
+   "start": 62.86,
+   "end": 66.491,
+   "duration": 3.631,
+   "words": 11
+  },
+  {
+   "sentence": "Fireworks belong in the sky, far from homes.",
+   "start": 66.491,
+   "end": 68.573,
+   "duration": 2.081,
+   "words": 8
+  },
+  {
+   "sentence": "Roombeek is why.",
+   "start": 68.573,
+   "end": 69.646,
+   "duration": 1.074,
+   "words": 3
+  }
+ ]
+}
